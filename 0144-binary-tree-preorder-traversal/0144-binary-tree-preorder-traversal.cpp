@@ -13,7 +13,9 @@ class Solution {
 public:
     vector<int> preorderTraversal(TreeNode* root) {
         vector<int> preorder;
-        if(root==nullptr) return preorder;
+        if(root==nullptr){
+            return preorder;
+        }
         stack<TreeNode*> st;
         st.push(root);
         while(!st.empty()){
