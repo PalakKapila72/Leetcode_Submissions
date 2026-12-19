@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0234-palindrome-linked-list) |
 | [0402-remove-k-digits](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0496-next-greater-element-i) |
@@ -412,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0295-find-median-from-data-stream) |
 | [0307-range-sum-query-mutable](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0307-range-sum-query-mutable) |
 | [0355-design-twitter](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0355-design-twitter) |
@@ -663,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0239-sliding-window-maximum) |
 ## Monotonic Queue
 |  |
