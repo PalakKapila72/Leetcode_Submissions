@@ -16,14 +16,14 @@ public:
         }
         ListNode* odd=head;
         ListNode* even=head->next;
-        ListNode* evenHead=head->next;
+        ListNode* evenhead=head->next;
         while(even!=nullptr && even->next!=nullptr){
             odd->next=even->next;
             odd=odd->next;
             even->next=odd->next;
             even=even->next;
         }
-        odd->next=evenHead;
+        odd->next=evenhead;
         return head;
     }
 };
