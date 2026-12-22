@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0713-subarray-product-less-than-k) |
 | [0735-asteroid-collision](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0735-asteroid-collision) |
+| [0845-longest-mountain-in-array](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0845-longest-mountain-in-array) |
 | [0846-hand-of-straights](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0875-koko-eating-bananas) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0455-assign-cookies) |
 | [0647-palindromic-substrings](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0647-palindromic-substrings) |
+| [0845-longest-mountain-in-array](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0845-longest-mountain-in-array) |
 | [0876-middle-of-the-linked-list](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0977-squares-of-a-sorted-array) |
 | [1755-closest-subsequence-sum](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/1755-closest-subsequence-sum) |
@@ -142,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0678-valid-parenthesis-string) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0698-partition-to-k-equal-sum-subsets) |
+| [0845-longest-mountain-in-array](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0845-longest-mountain-in-array) |
 | [0907-sum-of-subarray-minimums](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0907-sum-of-subarray-minimums) |
 | [0968-binary-tree-cameras](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0968-binary-tree-cameras) |
 | [1143-longest-common-subsequence](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/1143-longest-common-subsequence) |
@@ -702,6 +705,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0204-count-primes) |
+| [0845-longest-mountain-in-array](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0845-longest-mountain-in-array) |
 ## Number Theory
 |  |
 | ------- |
