@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0056-merge-intervals) |
 | [0073-set-matrix-zeroes](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0073-set-matrix-zeroes) |
+| [0075-sort-colors](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0084-largest-rectangle-in-histogram) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0031-next-permutation) |
 | [0042-trapping-rain-water](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0042-trapping-rain-water) |
 | [0061-rotate-list](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0061-rotate-list) |
+| [0075-sort-colors](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0141-linked-list-cycle) |
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0015-3sum) |
 | [0049-group-anagrams](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0169-majority-element) |
@@ -456,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0455-assign-cookies) |
 ## Binary Indexed Tree
 |  |
@@ -735,4 +739,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0703-kth-largest-element-in-a-stream) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
