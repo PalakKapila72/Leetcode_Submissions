@@ -113,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0151-reverse-words-in-a-string](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0295-find-median-from-data-stream) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0187-repeated-dna-sequences) |
+| [0202-happy-number](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0242-valid-anagram) |
@@ -400,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0029-divide-two-integers) |
 | [0048-rotate-image](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0070-climbing-stairs) |
+| [0202-happy-number](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0204-count-primes) |
 | [0282-expression-add-operators](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0282-expression-add-operators) |
 | [1248-count-number-of-nice-subarrays](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/1248-count-number-of-nice-subarrays) |
@@ -618,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/PalakKapila72/Leetcode_Submissions/tree/master/0202-happy-number) |
 ## Breadth-First Search
 |  |
 | ------- |
