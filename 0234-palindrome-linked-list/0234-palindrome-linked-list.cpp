@@ -20,22 +20,20 @@ public:
         ListNode* prev=nullptr;
         ListNode* curr=slow;
         while(curr!=nullptr){
-            ListNode* next=curr->next;
+            ListNode* temp=curr->next;
             curr->next=prev;
             prev=curr;
-            curr=next;
+            curr=temp;
         }
         ListNode* first=head;
         ListNode* second=prev;
         while(second!=nullptr){
             if(first->val!=second->val){
                 return false;
-
             }
-                first=first->next;
-                second=second->next;
+            first=first->next;
+            second=second->next;
         }
         return true;
-
     }
 };
