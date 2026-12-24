@@ -10,26 +10,26 @@
  */
 class Solution {
 public:
-    ListNode* merge(ListNode* head1,ListNode* head2){
+    ListNode* merge(ListNode* list1,ListNode* list2){
         ListNode* dummy=new ListNode(INT_MIN);
-        ListNode* tail=dummy;
-        while(head1 && head2){
-            if(head1->val<=head2->val){
-                tail->next=head1;
-                tail=tail->next;
-                head1=head1->next;
+        ListNode* temp=dummy;
+        while(list1&&list2){
+            if(list1->val<=list2->val){
+                temp->next=list1;
+                list1=list1->next;
+                temp=temp->next;
             }
             else{
-                tail->next=head2;
-                tail=tail->next;
-                head2=head2->next;
+                temp->next=list2;
+                list2=list2->next;
+                temp=temp->next;
             }
         }
-        if(head1){
-            tail->next=head1;
+        if(list1){
+            temp->next=list1;
         }
-        if(head2){
-            tail->next=head2;
+        if(list2){
+            temp->next=list2;
         }
         return dummy->next;
     }
@@ -47,7 +47,6 @@ public:
         slow->next=nullptr;
         ListNode* a=sortList(head);
         ListNode* b=sortList(second);
-       
         return merge(a,b);
 
     }
