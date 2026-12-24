@@ -6,12 +6,11 @@
  *     ListNode(int x) : val(x), next(NULL) {}
  * };
  */
- 
 class Solution {
 public:
     ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        ListNode *pA=headA;
-        ListNode *pB=headB;
+        ListNode* pA=headA;
+        ListNode* pB=headB;
         while(pA!=pB){
             if(pA==nullptr){
                 pA=headB;
