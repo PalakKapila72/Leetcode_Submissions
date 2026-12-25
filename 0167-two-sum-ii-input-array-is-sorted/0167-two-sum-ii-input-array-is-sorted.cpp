@@ -2,18 +2,19 @@ class Solution {
 public:
     vector<int> twoSum(vector<int>& numbers, int target) {
         int n=numbers.size();
-        int left=0;
-        int right=n-1;
-   
-        while(left<right){
-            if(numbers[left]+numbers[right]==target){
-                return {1+left,1+right};
+        int i=0;
+        int j=n-1;
+        int sum=0;
+        while(i<n){
+            sum=numbers[i]+numbers[j];
+            if(sum==target){
+                return {1+i,1+j};
             }
-            else if(numbers[left]+numbers[right]<target){
-                left++;
+            else if(sum>target){
+                j--;
             }
             else{
-                right--;
+                i++;
             }
         }
         return {};
